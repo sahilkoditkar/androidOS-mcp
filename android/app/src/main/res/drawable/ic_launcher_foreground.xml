@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A phone outline with a link dot, inside the adaptive-icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M43,30h22a5,5 0,0 1,5 5v38a5,5 0,0 1,-5 5h-22a5,5 0,0 1,-5 -5v-38a5,5 0,0 1,5 -5zM43,37v34h22v-34z" />
+    <path
+        android:fillColor="#34D399"
+        android:pathData="M54,54m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+</vector>
